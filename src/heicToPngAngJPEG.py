@@ -14,16 +14,6 @@ def convert_heic(input_path, output_path, output_format):
     except Exception as e:
         print(f"Error converting {input_path} to {output_path}: {e}")
 
-# def convert_to_png(input_path, output_path):
-#     try:
-#         img = Image.open(input_path)
-#         img = img.convert("RGB")
-#         img.save(output_path, "PNG", quality=95)
-#         print("saving the final image")
-
-#     except Exception as e:
-#         print(f"Error converting {input_path} to {output_path}: {e}")
-
 def main():
     input_path1 = Path("./Converter/image1.heic")
     output_path1 = Path("./Converted_jpeg.jpeg")
